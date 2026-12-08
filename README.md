@@ -2,64 +2,70 @@
 
 I build backend-heavy products and see them through to production.
 
-I'm a full-stack software engineer, backend-leaning, with 3+ years of shipping enterprise software. I co-founded Pivotr and built core modules of its ERP. **Available now** for roles in Bengaluru or remote in India.
+Full-stack software engineer, backend-leaning, based in Bengaluru. I write Rust libraries that ship to Python and JavaScript from a single core, build developer tools that run in the browser, and fix bugs in the open-source tools I use every day.
 
-- **Website:** [karthik.nz](https://karthik.nz), with case studies of the projects below
-- **Resume:** [karthik.nz/resume](https://karthik.nz/resume)
-- **Contact:** [karthikparam10@gmail.com](mailto:karthikparam10@gmail.com) or [LinkedIn](https://www.linkedin.com/in/karthik-paramesh)
-
-**Stack:** TypeScript, Node.js, NestJS, Next.js, React, PostgreSQL, Docker. Also Python and Rust.
-
-- 30+ customer deployments across two companies
-- Co-founded Pivotr and built core modules of its ERP, Aria
-- Two open-source libraries, workclock and fiscalclock, each published for Rust, Python and JavaScript
+**23 pull requests merged into other projects since October 2026**, including [Zed](https://github.com/zed-industries/zed), [Haystack](https://github.com/deepset-ai/haystack), [assistant-ui](https://github.com/assistant-ui/assistant-ui), [Arize Phoenix](https://github.com/Arize-ai/phoenix) and [Kiri](https://github.com/libracoder/kiri).
 
 ## Maintaining
 
-### [Blinkql](https://github.com/Karthik-beta/Blinkql)
+### [Blinkql](https://github.com/Karthik-beta/Blinkql): SQL on your local files, in the browser
 
-An in-browser SQL workbench: open a CSV, Parquet or JSON file and query it on your own machine, with no upload. Every performance change is benchmarked and published.
+Open a CSV, Excel, Parquet, JSON, DuckDB or SQLite file and query it with SQL in milliseconds. The engine runs inside the tab, so your files never leave your machine: no account, no server, no upload. Every performance change is benchmarked and published.
 
-TypeScript, React, DuckDB-WASM, Apache Arrow
+<a href="https://blinkql.karthik.nz">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Karthik-beta/Blinkql/main/docs/screenshots/workbench-dark.png">
+  <img src="https://raw.githubusercontent.com/Karthik-beta/Blinkql/main/docs/screenshots/workbench-light.png" alt="The Blinkql workbench: tables in the sidebar, a SQL query in the editor and its results in the grid below" width="720">
+</picture>
+</a>
 
-[Try it](https://blinkql.karthik.nz) · [Case study](https://karthik.nz/work/blinkql)
+TypeScript, React, DuckDB-WASM, Apache Arrow · [Try it](https://blinkql.karthik.nz) · [Case study](https://karthik.nz/work/blinkql) · [Good first issues](https://github.com/Karthik-beta/Blinkql/issues?q=is%3Aopen+label%3A%22good+first+issue%22)
 
-It's early and built in the open, with a public [roadmap](https://github.com/Karthik-beta/Blinkql/wiki/Roadmap-and-Milestones), scoped issues and a [contributing guide](https://github.com/Karthik-beta/Blinkql/blob/main/CONTRIBUTING.md). If you're looking for a way in, start with a [good first issue](https://github.com/Karthik-beta/Blinkql/issues?q=is%3Aopen+label%3A%22good+first+issue%22). I review PRs quickly.
+It's built in the open, with a public [roadmap](https://github.com/Karthik-beta/Blinkql/wiki/Roadmap-and-Milestones) and a [contributing guide](https://github.com/Karthik-beta/Blinkql/blob/main/CONTRIBUTING.md). I review PRs quickly.
 
-### [workclock](https://github.com/Karthik-beta/workclock)
+### [workclock](https://github.com/Karthik-beta/workclock): business-time arithmetic for Rust, Python and JavaScript
 
-Business-time arithmetic (working hours, SLAs, shifts, holidays and time zones) with a Rust core and bindings for Python and JavaScript. Published on crates.io, PyPI and npm.
+Working hours, SLAs, shifts, holidays and time zones, computed by one Rust core and published to all three ecosystems. A maintained replacement for `businesstimedelta`, with a compatibility layer.
 
-Rust, Python (PyO3), WebAssembly, TypeScript
+[![crates.io](https://img.shields.io/crates/v/workclock?label=crates.io)](https://crates.io/crates/workclock) [![PyPI](https://img.shields.io/pypi/v/workclock?label=PyPI)](https://pypi.org/project/workclock/) [![npm](https://img.shields.io/npm/v/workclock?label=npm)](https://www.npmjs.com/package/workclock)
 
-[Docs](https://workclock.karthik.nz/docs/) · [Case study](https://karthik.nz/work/workclock)
+```sh
+cargo add workclock jiff   # or: pip install workclock / npm i workclock
+```
 
-### [fiscalclock](https://github.com/Karthik-beta/fiscalclock)
+Rust, PyO3, WebAssembly, TypeScript · [Docs](https://workclock.karthik.nz/docs/) · [Playground](https://workclock.karthik.nz/playground/) · [Case study](https://karthik.nz/work/workclock)
 
-A fiscal calendar engine: describe a fiscal calendar as JSON (4-4-5 week patterns, 52/53-week years, fixed-date years) and get the fiscal year, quarter, period and week of any date. A Rust core with Python and JavaScript bindings, published on crates.io, PyPI and npm. All three packages are checked against the same 288 conformance vectors and must return identical output.
+### [fiscalclock](https://github.com/Karthik-beta/fiscalclock): fiscal calendars from a JSON definition
 
-Rust, Python (PyO3), WebAssembly, TypeScript
+Describe a fiscal calendar (4-4-5 week patterns, 52/53-week years, fixed-date years) and get the fiscal year, quarter, period and week of any date. The Rust, Python and JavaScript packages are checked against the same 288 conformance vectors and must return identical output.
 
-[Docs](https://fiscalclock.karthik.nz)
+[![crates.io](https://img.shields.io/crates/v/fiscalclock?label=crates.io)](https://crates.io/crates/fiscalclock) [![PyPI](https://img.shields.io/pypi/v/fiscalclock?label=PyPI)](https://pypi.org/project/fiscalclock/) [![npm](https://img.shields.io/npm/v/fiscalclock?label=npm)](https://www.npmjs.com/package/fiscalclock)
 
-## Shipped
-
-### [Aria](https://github.com/Karthik-beta/Aria) (Pivotr)
-
-The asset and inventory modules of a modular B2B ERP, built from data model to deployment. The Asset Management module went through 12 customer deployments.
-
-TypeScript, NestJS, tRPC, Prisma, PostgreSQL, Next.js, Docker
-
-[Case study](https://karthik.nz/work/aria)
-
-### [Job Matcher](https://github.com/Karthik-beta/AI-Job-Resume-Matcher)
-
-A self-hosted tool that watches the job boards I follow, filters listings by location and experience, and scores each one against my resume with an LLM. Runs are queued, idempotent and budget-aware.
-
-TypeScript, Bun, NestJS, Next.js, Effect, PostgreSQL, BullMQ, Docker
-
-[Site](https://karthik-beta.github.io/AI-Job-Resume-Matcher/) · [Case study](https://karthik.nz/work/job-matcher)
+Rust, PyO3, WebAssembly, TypeScript · [Docs](https://fiscalclock.karthik.nz)
 
 ## Upstream
 
-I fix things in the tools I use. [My pull requests to other projects](https://github.com/search?q=author%3AKarthik-beta+is%3Apr+-user%3AKarthik-beta&type=pullrequests)
+I fix things in the tools I use. Some highlights:
+
+- **[Zed](https://github.com/zed-industries/zed/pull/67827):** opening a folder with `Zed.exe` on Windows no longer changes the saved CLI open behavior.
+- **[Haystack](https://github.com/deepset-ai/haystack/pulls?q=is%3Apr+author%3AKarthik-beta+is%3Amerged):** input validation for `InMemoryDocumentStore` and `SASEvaluator`, and `MSGToDocument` handling files without a path.
+- **[assistant-ui](https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3AKarthik-beta+is%3Amerged):** 7 merged PRs, including run and thread state recovery in the Python backend and API reference fixes in the docs.
+- **[Kiri](https://github.com/libracoder/kiri/pulls?q=is%3Apr+author%3AKarthik-beta+is%3Amerged):** `docker load` accepts gzip-compressed archives, and the Logs tab no longer restyles every line for each new one.
+- **[Arize Phoenix](https://github.com/Arize-ai/phoenix/pull/17512):** the annotation config table shows each config's optimization direction.
+
+[All my pull requests to other projects](https://github.com/search?q=author%3AKarthik-beta+is%3Apr+-user%3AKarthik-beta&type=pullrequests)
+
+## Shipped
+
+- **[Aria](https://github.com/Karthik-beta/Aria) (Pivotr):** the asset and inventory modules of a modular B2B ERP, built from data model to deployment. The Asset Management module went through 12 customer deployments. TypeScript, NestJS, tRPC, Prisma, PostgreSQL. [Case study](https://karthik.nz/work/aria)
+- **[Job Matcher](https://github.com/Karthik-beta/AI-Job-Resume-Matcher):** a self-hosted tool that watches job boards and scores each listing against a resume with an LLM, with queued, idempotent, budget-aware runs. TypeScript, Bun, Effect, BullMQ. [Case study](https://karthik.nz/work/job-matcher)
+
+I co-founded Pivotr and built core modules of its ERP, with 30+ customer deployments across two companies.
+
+**Stack:** TypeScript, Node.js, NestJS, Next.js, React, PostgreSQL, Docker, Rust, Python.
+
+## Get in touch
+
+**Available now** for roles in Bengaluru or remote in India.
+
+[karthik.nz](https://karthik.nz) · [Resume](https://karthik.nz/resume) · [karthikparam10@gmail.com](mailto:karthikparam10@gmail.com) · [LinkedIn](https://www.linkedin.com/in/karthik-paramesh)
