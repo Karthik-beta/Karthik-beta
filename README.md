@@ -4,7 +4,7 @@ I build backend-heavy products and see them through to production.
 
 Full-stack software engineer, backend-leaning, based in Bengaluru. I write Rust libraries that ship to Python and JavaScript from a single core, build developer tools that run in the browser, and fix bugs in the open-source tools I use every day.
 
-**23 pull requests merged into other projects since October 2026**, including [Zed](https://github.com/zed-industries/zed), [Haystack](https://github.com/deepset-ai/haystack), [assistant-ui](https://github.com/assistant-ui/assistant-ui), [Arize Phoenix](https://github.com/Arize-ai/phoenix) and [Kiri](https://github.com/libracoder/kiri).
+**32 pull requests merged into other projects since October 2026**, including [Zed](https://github.com/zed-industries/zed), [Haystack](https://github.com/deepset-ai/haystack), [assistant-ui](https://github.com/assistant-ui/assistant-ui), [Arize Phoenix](https://github.com/Arize-ai/phoenix) and [Kiri](https://github.com/libracoder/kiri).
 
 ## Maintaining
 
