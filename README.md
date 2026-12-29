@@ -1,10 +1,10 @@
 # Karthik Parameshwara
 
-I build backend-heavy products and see them through to production.
+**47 pull requests merged into other projects since October 2026**, including [Zed](https://github.com/zed-industries/zed), [Haystack](https://github.com/deepset-ai/haystack), [assistant-ui](https://github.com/assistant-ui/assistant-ui), [Arize Phoenix](https://github.com/Arize-ai/phoenix), [jiff](https://github.com/BurntSushi/jiff) and [Kiri](https://github.com/libracoder/kiri).
 
-Full-stack software engineer, backend-leaning, based in Bengaluru. I write Rust libraries that ship to Python and JavaScript from a single core, build developer tools that run in the browser, and fix bugs in the open-source tools I use every day.
+I write Rust libraries that ship to Python and JavaScript from a single core, and developer tools that run in the browser. Full-stack software engineer, backend-leaning, based in Bengaluru.
 
-**38 pull requests merged into other projects since October 2026**, including [Zed](https://github.com/zed-industries/zed), [Haystack](https://github.com/deepset-ai/haystack), [assistant-ui](https://github.com/assistant-ui/assistant-ui), [Arize Phoenix](https://github.com/Arize-ai/phoenix), [jiff](https://github.com/BurntSushi/jiff) and [Kiri](https://github.com/libracoder/kiri).
+**Try something in your browser:** [query a CSV with SQL](https://blinkql.karthik.nz) · [work out an SLA deadline](https://workclock.karthik.nz/playground/) · [find a date's fiscal quarter](https://fiscalclock.karthik.nz/playground/)
 
 ## Maintaining
 
@@ -33,11 +33,13 @@ Working hours, SLAs, shifts, holidays and time zones, computed by one Rust core 
 cargo add workclock jiff   # or: pip install workclock / npm i workclock
 ```
 
+Also in the works, not released yet: a [Polars plugin](https://github.com/Karthik-beta/workclock-polars), [Airflow timetables](https://github.com/Karthik-beta/workclock-airflow), a [DuckDB extension](https://github.com/Karthik-beta/workclock-duckdb), an [MCP server](https://github.com/Karthik-beta/workclock-mcp), and [Go](https://github.com/Karthik-beta/workclock-go) and [PHP](https://github.com/Karthik-beta/workclock-php) bindings.
+
 Rust, PyO3, WebAssembly, TypeScript · [Docs](https://workclock.karthik.nz/docs/) · [Playground](https://workclock.karthik.nz/playground/) · [Case study](https://karthik.nz/work/workclock)
 
 ### [fiscalclock](https://github.com/Karthik-beta/fiscalclock): fiscal calendars from a JSON definition
 
-Describe a fiscal calendar (4-4-5 week patterns, 52/53-week years, fixed-date years) and get the fiscal year, quarter, period and week of any date. The Rust, Python and JavaScript packages are checked against the same 288 conformance vectors and must return identical output.
+Describe a fiscal calendar (4-4-5 week patterns, 52/53-week years, fixed-date years) and get the fiscal year, quarter, period and week of any date. The Rust, Python and JavaScript packages are checked against shared conformance vectors and must return identical output.
 
 [![crates.io](https://img.shields.io/crates/v/fiscalclock?label=crates.io)](https://crates.io/crates/fiscalclock) [![PyPI](https://img.shields.io/pypi/v/fiscalclock?label=PyPI)](https://pypi.org/project/fiscalclock/) [![npm](https://img.shields.io/npm/v/fiscalclock?label=npm)](https://www.npmjs.com/package/fiscalclock)
 
@@ -49,7 +51,9 @@ I fix things in the tools I use. Some highlights:
 
 - **[Zed](https://github.com/zed-industries/zed/pull/67827):** opening a folder with `Zed.exe` on Windows no longer changes the saved CLI open behavior.
 - **[Haystack](https://github.com/deepset-ai/haystack/pulls?q=is%3Apr+author%3AKarthik-beta+is%3Amerged):** input validation for `InMemoryDocumentStore` and `SASEvaluator`, and `MSGToDocument` handling files without a path.
-- **[assistant-ui](https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3AKarthik-beta+is%3Amerged):** 7 merged PRs, including run and thread state recovery in the Python backend and API reference fixes in the docs.
+- **[assistant-ui](https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3AKarthik-beta+is%3Amerged):** 12 merged PRs, including run and thread state recovery in the Python backend and API reference fixes in the docs.
+- **[doory](https://github.com/shaongitbd/doory/pulls?q=is%3Apr+author%3AKarthik-beta+is%3Amerged):** 11 merged PRs in an open-source Canva alternative, mostly cropping, layers and brand kits.
+- **[jiff](https://github.com/BurntSushi/jiff/pull/788):** comparison and hash traits for the Diesel nullable wrapper types.
 - **[Kiri](https://github.com/libracoder/kiri/pulls?q=is%3Apr+author%3AKarthik-beta+is%3Amerged):** `docker load` accepts gzip-compressed archives, and the Logs tab no longer restyles every line for each new one.
 - **[Arize Phoenix](https://github.com/Arize-ai/phoenix/pull/17512):** the annotation config table shows each config's optimization direction.
 
