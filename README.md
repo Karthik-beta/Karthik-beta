@@ -8,6 +8,10 @@ I write Rust libraries that ship to Python and JavaScript from a single core, an
 
 ## Maintaining
 
+### [Bellrope](https://github.com/Karthik-beta/bellrope): an open-source on-call pager
+
+Messages the right people one by one on Telegram until someone answers. Rust on Cloudflare Workers. In testing, before its first release.
+
 ### [Blinkql](https://github.com/Karthik-beta/Blinkql): SQL on your local files, in the browser
 
 Open a CSV, Excel, Parquet, JSON, DuckDB or SQLite file and query it with SQL in milliseconds. The engine runs inside the tab, so your files never leave your machine: no account, no server, no upload. Every performance change is benchmarked and published.
