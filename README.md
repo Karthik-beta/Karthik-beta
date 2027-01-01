@@ -56,17 +56,17 @@ I fix things in the tools I use. Some highlights:
 - <img src="https://github.com/zed-industries.png?size=36" width="18" height="18" align="absmiddle" alt="">&nbsp;**[Zed](https://github.com/zed-industries/zed/pull/67827):** opening a folder with `Zed.exe` on Windows no longer changes the saved CLI open behavior.
 - <img src="https://github.com/deepset-ai.png?size=36" width="18" height="18" align="absmiddle" alt="">&nbsp;**[Haystack](https://github.com/deepset-ai/haystack/pulls?q=is%3Apr+author%3AKarthik-beta+is%3Amerged):** input validation for `InMemoryDocumentStore` and `SASEvaluator`, and `MSGToDocument` handling files without a path.
 - <img src="https://github.com/assistant-ui.png?size=36" width="18" height="18" align="absmiddle" alt="">&nbsp;**[assistant-ui](https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3AKarthik-beta+is%3Amerged):** 12 merged PRs, including run and thread state recovery in the Python backend and API reference fixes in the docs.
-- **[doory](https://github.com/shaongitbd/doory/pulls?q=is%3Apr+author%3AKarthik-beta+is%3Amerged):** 11 merged PRs in an open-source Canva alternative, mostly cropping, layers and brand kits.
+- <img src="https://raw.githubusercontent.com/shaongitbd/doory/HEAD/frontend/public/icons/icon-192.png" width="18" height="18" align="absmiddle" alt="">&nbsp;**[doory](https://github.com/shaongitbd/doory/pulls?q=is%3Apr+author%3AKarthik-beta+is%3Amerged):** 11 merged PRs in an open-source Canva alternative, mostly cropping, layers and brand kits.
 - **[jiff](https://github.com/BurntSushi/jiff/pull/788):** comparison and hash traits for the Diesel nullable wrapper types.
-- **[Kiri](https://github.com/libracoder/kiri/pulls?q=is%3Apr+author%3AKarthik-beta+is%3Amerged):** `docker load` accepts gzip-compressed archives, and the Logs tab no longer restyles every line for each new one.
+- <img src="https://raw.githubusercontent.com/libracoder/kiri/HEAD/brand/icon/kiri-app-icon.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;**[Kiri](https://github.com/libracoder/kiri/pulls?q=is%3Apr+author%3AKarthik-beta+is%3Amerged):** `docker load` accepts gzip-compressed archives, and the Logs tab no longer restyles every line for each new one.
 - <img src="https://github.com/Arize-ai.png?size=36" width="18" height="18" align="absmiddle" alt="">&nbsp;**[Arize Phoenix](https://github.com/Arize-ai/phoenix/pull/17512):** the annotation config table shows each config's optimization direction.
 
 [All my pull requests to other projects](https://github.com/search?q=author%3AKarthik-beta+is%3Apr+-user%3AKarthik-beta&type=pullrequests)
 
 ## Shipped
 
-- **[Aria](https://github.com/Karthik-beta/Aria) (Pivotr):** the asset and inventory modules of a modular B2B ERP, built from data model to deployment. The Asset Management module went through 12 customer deployments. TypeScript, NestJS, tRPC, Prisma, PostgreSQL. [Case study](https://karthik.nz/work/aria)
-- **[Job Matcher](https://github.com/Karthik-beta/AI-Job-Resume-Matcher):** a self-hosted tool that watches job boards and scores each listing against a resume with an LLM, with queued, idempotent, budget-aware runs. TypeScript, Bun, Effect, BullMQ. [Case study](https://karthik.nz/work/job-matcher)
+- <img src="https://raw.githubusercontent.com/Karthik-beta/Aria/HEAD/site/icons/favicon-default.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;**[Aria](https://github.com/Karthik-beta/Aria) (Pivotr):** the asset and inventory modules of a modular B2B ERP, built from data model to deployment. The Asset Management module went through 12 customer deployments. TypeScript, NestJS, tRPC, Prisma, PostgreSQL. [Case study](https://karthik.nz/work/aria)
+- <img src="https://raw.githubusercontent.com/Karthik-beta/AI-Job-Resume-Matcher/HEAD/docs/brand/mark.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;**[Job Matcher](https://github.com/Karthik-beta/AI-Job-Resume-Matcher):** a self-hosted tool that watches job boards and scores each listing against a resume with an LLM, with queued, idempotent, budget-aware runs. TypeScript, Bun, Effect, BullMQ. [Case study](https://karthik.nz/work/job-matcher)
 
 I co-founded Pivotr and built core modules of its ERP, with 30+ customer deployments across two companies.
 
