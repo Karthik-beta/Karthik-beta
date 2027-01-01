@@ -17,10 +17,10 @@ Messages the right people one by one on Telegram until someone answers. Rust on 
 Open a CSV, Excel, Parquet, JSON, DuckDB or SQLite file and query it with SQL in milliseconds. The engine runs inside the tab, so your files never leave your machine: no account, no server, no upload. Every performance change is benchmarked and published.
 
 <a href="https://blinkql.karthik.nz">
-<picture>
+<!-- <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Karthik-beta/Blinkql/main/docs/screenshots/workbench-dark.png">
   <img src="https://raw.githubusercontent.com/Karthik-beta/Blinkql/main/docs/screenshots/workbench-light.png" alt="The Blinkql workbench: tables in the sidebar, a SQL query in the editor and its results in the grid below" width="720">
-</picture>
+</picture> -->
 </a>
 
 TypeScript, React, DuckDB-WASM, Apache Arrow · [Try it](https://blinkql.karthik.nz) · [Case study](https://karthik.nz/work/blinkql) · [Good first issues](https://github.com/Karthik-beta/Blinkql/issues?q=is%3Aopen+label%3A%22good+first+issue%22)
