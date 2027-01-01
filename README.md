@@ -76,4 +76,4 @@ I co-founded Pivotr and built core modules of its ERP, with 30+ customer deploym
 
 **Available now** for roles in Bengaluru or remote in India.
 
-[karthik.nz](https://karthik.nz) · [Resume](https://karthik.nz/resume) · [karthikparam10@gmail.com](mailto:karthikparam10@gmail.com) · [LinkedIn](https://www.linkedin.com/in/karthik-paramesh)
+<img src="https://karthik.nz/icon.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;[karthik.nz](https://karthik.nz) · [Resume](https://karthik.nz/resume) · [karthikparam10@gmail.com](mailto:karthikparam10@gmail.com) · [LinkedIn](https://www.linkedin.com/in/karthik-paramesh)
