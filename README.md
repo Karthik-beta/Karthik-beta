@@ -1,6 +1,6 @@
 # Karthik Parameshwara
 
-**47 pull requests merged into other projects since October 2026**, including [Zed](https://github.com/zed-industries/zed), [Haystack](https://github.com/deepset-ai/haystack), [assistant-ui](https://github.com/assistant-ui/assistant-ui), [Arize Phoenix](https://github.com/Arize-ai/phoenix), [jiff](https://github.com/BurntSushi/jiff) and [Kiri](https://github.com/libracoder/kiri).
+**48 pull requests merged into other projects since October 2026**, including [Zed](https://github.com/zed-industries/zed), [Haystack](https://github.com/deepset-ai/haystack), [assistant-ui](https://github.com/assistant-ui/assistant-ui), [Arize Phoenix](https://github.com/Arize-ai/phoenix), [jiff](https://github.com/BurntSushi/jiff) and [Kiri](https://github.com/libracoder/kiri).
 
 I write Rust libraries that ship to Python and JavaScript from a single core, and developer tools that run in the browser. Full-stack software engineer, backend-leaning, based in Bengaluru.
 
