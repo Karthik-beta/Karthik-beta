@@ -8,11 +8,11 @@ I write Rust libraries that ship to Python and JavaScript from a single core, an
 
 ## Maintaining
 
-### [Bellrope](https://github.com/Karthik-beta/bellrope): an open-source on-call pager
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bellrope-dark.svg"><img src="https://raw.githubusercontent.com/Karthik-beta/bellrope/HEAD/docs/design/mark.svg" width="29" height="29" align="absmiddle" alt=""></picture>&nbsp;[Bellrope](https://github.com/Karthik-beta/bellrope): an open-source on-call pager
 
 Messages the right people one by one on Telegram until someone answers. Rust on Cloudflare Workers. In testing, before its first release.
 
-### [Blinkql](https://github.com/Karthik-beta/Blinkql): SQL on your local files, in the browser
+### <img src="https://raw.githubusercontent.com/Karthik-beta/Blinkql/HEAD/brand/icon/blinkql-icon.svg" width="29" height="29" align="absmiddle" alt="">&nbsp;[Blinkql](https://github.com/Karthik-beta/Blinkql): SQL on your local files, in the browser
 
 Open a CSV, Excel, Parquet, JSON, DuckDB or SQLite file and query it with SQL in milliseconds. The engine runs inside the tab, so your files never leave your machine: no account, no server, no upload. Every performance change is benchmarked and published.
 
@@ -27,7 +27,7 @@ TypeScript, React, DuckDB-WASM, Apache Arrow · [Try it](https://blinkql.karthik
 
 It's built in the open, with a public [roadmap](https://github.com/Karthik-beta/Blinkql/wiki/Roadmap-and-Milestones) and a [contributing guide](https://github.com/Karthik-beta/Blinkql/blob/main/CONTRIBUTING.md). I review PRs quickly.
 
-### [workclock](https://github.com/Karthik-beta/workclock): business-time arithmetic for Rust, Python and JavaScript
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/workclock-dark.svg"><img src="https://raw.githubusercontent.com/Karthik-beta/workclock/HEAD/website/assets/mark.svg" width="29" height="29" align="absmiddle" alt=""></picture>&nbsp;[workclock](https://github.com/Karthik-beta/workclock): business-time arithmetic for Rust, Python and JavaScript
 
 Working hours, SLAs, shifts, holidays and time zones, computed by one Rust core and published to all three ecosystems. A maintained replacement for `businesstimedelta`, with a compatibility layer.
 
@@ -41,7 +41,7 @@ Also in the works, not released yet: a [Polars plugin](https://github.com/Karthi
 
 Rust, PyO3, WebAssembly, TypeScript · [Docs](https://workclock.karthik.nz/docs/) · [Playground](https://workclock.karthik.nz/playground/) · [Case study](https://karthik.nz/work/workclock)
 
-### [fiscalclock](https://github.com/Karthik-beta/fiscalclock): fiscal calendars from a JSON definition
+### <img src="https://raw.githubusercontent.com/Karthik-beta/fiscalclock/HEAD/assets/brand/icons/icon-tile.svg" width="29" height="29" align="absmiddle" alt="">&nbsp;[fiscalclock](https://github.com/Karthik-beta/fiscalclock): fiscal calendars from a JSON definition
 
 Describe a fiscal calendar (4-4-5 week patterns, 52/53-week years, fixed-date years) and get the fiscal year, quarter, period and week of any date. The Rust, Python and JavaScript packages are checked against shared conformance vectors and must return identical output.
 
@@ -53,13 +53,13 @@ Rust, PyO3, WebAssembly, TypeScript · [Docs](https://fiscalclock.karthik.nz)
 
 I fix things in the tools I use. Some highlights:
 
-- **[Zed](https://github.com/zed-industries/zed/pull/67827):** opening a folder with `Zed.exe` on Windows no longer changes the saved CLI open behavior.
-- **[Haystack](https://github.com/deepset-ai/haystack/pulls?q=is%3Apr+author%3AKarthik-beta+is%3Amerged):** input validation for `InMemoryDocumentStore` and `SASEvaluator`, and `MSGToDocument` handling files without a path.
-- **[assistant-ui](https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3AKarthik-beta+is%3Amerged):** 12 merged PRs, including run and thread state recovery in the Python backend and API reference fixes in the docs.
+- <img src="https://github.com/zed-industries.png?size=36" width="18" height="18" align="absmiddle" alt="">&nbsp;**[Zed](https://github.com/zed-industries/zed/pull/67827):** opening a folder with `Zed.exe` on Windows no longer changes the saved CLI open behavior.
+- <img src="https://github.com/deepset-ai.png?size=36" width="18" height="18" align="absmiddle" alt="">&nbsp;**[Haystack](https://github.com/deepset-ai/haystack/pulls?q=is%3Apr+author%3AKarthik-beta+is%3Amerged):** input validation for `InMemoryDocumentStore` and `SASEvaluator`, and `MSGToDocument` handling files without a path.
+- <img src="https://github.com/assistant-ui.png?size=36" width="18" height="18" align="absmiddle" alt="">&nbsp;**[assistant-ui](https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3AKarthik-beta+is%3Amerged):** 12 merged PRs, including run and thread state recovery in the Python backend and API reference fixes in the docs.
 - **[doory](https://github.com/shaongitbd/doory/pulls?q=is%3Apr+author%3AKarthik-beta+is%3Amerged):** 11 merged PRs in an open-source Canva alternative, mostly cropping, layers and brand kits.
 - **[jiff](https://github.com/BurntSushi/jiff/pull/788):** comparison and hash traits for the Diesel nullable wrapper types.
 - **[Kiri](https://github.com/libracoder/kiri/pulls?q=is%3Apr+author%3AKarthik-beta+is%3Amerged):** `docker load` accepts gzip-compressed archives, and the Logs tab no longer restyles every line for each new one.
-- **[Arize Phoenix](https://github.com/Arize-ai/phoenix/pull/17512):** the annotation config table shows each config's optimization direction.
+- <img src="https://github.com/Arize-ai.png?size=36" width="18" height="18" align="absmiddle" alt="">&nbsp;**[Arize Phoenix](https://github.com/Arize-ai/phoenix/pull/17512):** the annotation config table shows each config's optimization direction.
 
 [All my pull requests to other projects](https://github.com/search?q=author%3AKarthik-beta+is%3Apr+-user%3AKarthik-beta&type=pullrequests)
 
